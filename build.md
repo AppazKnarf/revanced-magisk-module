@@ -1,4 +1,3 @@
-Instagram: 456.0.0.53.78  
 Reddit-Morphe: 2026.40.0  
 YouTube-Morphe: 21.35.448  
 
@@ -13,3 +12,7 @@ Patches: crimera/piko/patches-3.13.0-dev.2.mpp
 CLI: MorpheApp/morphe-cli/morphe-desktop-2.7.0-all.jar  
 Patches: MorpheApp/morphe-patches/patches-2.6.0.mpp  
 [Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0)  
+
+Skipped:  
+Patches: crimera/piko/patches-3.13.0-dev.2.mpp  
+Patches: MorpheApp/morphe-patches/patches-2.6.0.mpp    
